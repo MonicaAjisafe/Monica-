@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Preview Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            /* Colors */
+            --primary-yellow: hsl(47, 88%, 63%);
+            --neutral-white: hsl(0, 0%, 100%);
+            --neutral-grey: hsl(0, 0%, 50%);
+            --neutral-black: hsl(0, 0%, 7%);
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Figtree', sans-serif;
+            background-color: var(--primary-yellow);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .blog-card {
+            background-color: var(--neutral-white);
+            border: 1px solid var(--neutral-black);
+            border-radius: 20px;
+            box-shadow: 8px 8px 0px var(--neutral-black);
+            max-width: 380px; /* Adjust as needed */
+            overflow: hidden;
+            padding: 24px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .card-image {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .category {
+            background-color: var(--primary-yellow);
+            color: var(--neutral-black);
+            font-weight: 800;
+            padding: 6px 12px;
+            border-radius: 5px;
+            display: inline-block; /* Allows padding to correctly wrap text */
+            align-self: flex-start; /* Keeps it aligned to the left */
+            font-size: 0.9rem;
+        }
+
+        .published-date {
+            font-size: 0.875rem;
+            color: var(--neutral-black);
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--neutral-black);
+            margin: 0;
+            cursor: pointer;
+        }
+
+        .card-title:hover {
+            color: var(--primary-yellow);
+        }
+
+        .card-description {
+            font-size: 1rem;
+            color: var(--neutral-grey);
+            line-height: 1.5;
+        }
+
+        .author-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .author-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+        }
+
+        .author-name {
+            font-weight: 800;
+            font-size: 0.9rem;
+            color: var(--neutral-black);
+        }
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        <div class="blog-card">
+            <img src="https://i.postimg.cc/2Sx3JN48/mobile-design-2.jpg" alt="kebb" class="card-image">
+            <div class="card-content">
+                <span class="category">Learning</span>
+                <p class="published-date">Published 21 Dec 2023</p>
+                <h2 class="card-title">HTML & CSS foundations</h2>
+                <p class="card-description">
+                    These languages are the backbone of every website, defining structure, content, and presentation.
+                </p>
+                <div class="author-info">
+                    <img src="https://i.postimg.cc/DzGcVZw3/image-avatar.webp" alt="Greg Hooper's avatar" class="author-avatar">
+                    <span class="author-name">Greg Hooper</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
